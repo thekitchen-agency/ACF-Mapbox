@@ -3,7 +3,7 @@
 Plugin Name: ACF Mapbox Integration
 Plugin URI: https://thekitchen.agency
 Description: Adds a custom Advanced Custom Fields (ACF) Pro field type for Mapbox maps.
-Version: 1.1.0
+Version: 1.1.1
 Author: thekitchen.agency
 Author URI: https://thekitchen.agency
 License: GPL2+
@@ -23,7 +23,7 @@ if (!class_exists('ACF_Mapbox_Field_Plugin')) {
         /**
          * Plugin version.
          */
-        const VERSION = '1.1.0';
+        const VERSION = '1.1.1';
 
         /**
          * Constructor.
